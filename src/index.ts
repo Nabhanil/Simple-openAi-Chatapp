@@ -12,7 +12,7 @@ const MAX_TOKEN = 500;
 const context: OpenAI.Chat.Completions.ChatCompletionMessageParam[] = [
   {
     role: "system",
-    content: "Act like a super cool gpt-40 bro",
+    content: "Act like a super cool bro",
   },
 ];
 
